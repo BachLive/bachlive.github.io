@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bachlive.twa",
+        "sha256_cert_fingerprints": ["EF:1F:4A:1B:3C:E3:3D:4F:0A:0A:AD:41:E7:EB:FD:2A:3A:8D:3B:BA:AD:CD:0B:32:CF:B6:20:7C:5D:FA:31:F6"]
+      }
+    }]
